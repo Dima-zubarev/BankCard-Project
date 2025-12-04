@@ -40,3 +40,8 @@ exclude = [
     "venv",
 ]
 
+[tool.poetry]
+name = "project-name"
+version = "0.1.0"
+description = ""
+authors = ["Dima Zubarew <zubarew.dmitry2018@yandex.ru>"]
