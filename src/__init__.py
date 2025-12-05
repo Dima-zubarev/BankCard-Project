@@ -1,1 +1,12 @@
-# from .processing import filter_by_state, sort_by_date
+"""
+BankCard пакет для обработки данных банковских карт.
+
+Этот пакет включает модули для:
+- маскирования номеров карт (masks.py);
+- обработки транзакций (processing.py);
+- создания UI-компонентов (widget.py).
+
+Экспортируемые функции из модуля processing:
+- filter_by_state(data, state) — фильтрует данные по состоянию;
+- sort_by_date(data) — сортирует данные по дате.
+"""

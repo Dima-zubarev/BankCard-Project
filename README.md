@@ -4,7 +4,7 @@
 Разработка виджета для отображения банковских операций клиента с фильтрацией и сортировкой.
 
 ## Установка
-1. Клонируйте репозиторий: `git clone https://github.com/ваш_ник/BankCard-Project.git`
+1. Клонируйте репозиторий: `git clone https://github.com/Dima-zubarev/BankCard-Project.git`
 2. Перейдите в директорию проекта: `cd BankCard-Project`
 3. Установите зависимости (если есть): `pip install -r requirements.txt`
 
