@@ -1,4 +1,5 @@
-from typing import List, Dict, Optional
+from datetime import datetime
+from typing import Dict, List
 
 
 def filter_by_state(operations: List[Dict], state: str = 'EXECUTED') -> List[Dict]:
@@ -10,10 +11,6 @@ def filter_by_state(operations: List[Dict], state: str = 'EXECUTED') -> List[Dic
     :return: новый список словарей, отфильтрованный по состоянию
     """
     return [op for op in operations if op.get('state') == state]
-
-
-from typing import List, Dict, Optional
-from datetime import datetime
 
 
 def sort_by_date(operations: List[Dict], reverse: bool = True) -> List[Dict]:
